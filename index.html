@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage Waylen Law Firm | Probate & Estate Law</title>
+<meta name="description" content="Heritage Waylen Law Firm — a court-inspired demo website for probate and estate legal services.">
+<style>
+:root{
+  --navy:#101820; --ink:#18222b; --gold:#b08a45; --cream:#f5f1e8;
+  --paper:#fffdf8; --muted:#66717a; --line:#d9d2c5;
+}
+*{box-sizing:border-box} body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--cream);line-height:1.65}
+a{text-decoration:none;color:inherit}.topbar{background:var(--navy);color:#fff;padding:9px 6%;font:13px Arial,sans-serif;letter-spacing:.04em;text-align:right}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{max-width:1180px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:14px}.brand img{width:66px;height:66px;object-fit:contain}.brand strong{font-size:23px;letter-spacing:.04em}.brand small{display:block;font:11px Arial,sans-serif;color:var(--muted);letter-spacing:.16em;margin-top:2px}
+nav{display:flex;gap:24px;font:13px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+nav a:hover{color:var(--gold)}.cta{background:var(--navy);color:#fff!important;padding:11px 15px;border-radius:2px}
+.hero{background:linear-gradient(rgba(16,24,32,.91),rgba(16,24,32,.91)),url('logo.png') center/260px no-repeat;color:#fff;padding:90px 24px;text-align:center;border-bottom:5px solid var(--gold)}
+.hero .eyebrow{font:12px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#d7bb83}.hero h1{font-size:clamp(38px,6vw,68px);font-weight:normal;margin:12px 0 15px}.hero p{max-width:760px;margin:0 auto 30px;color:#e6e8e9;font-size:18px}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:13px 22px;margin:5px;font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}.btn.alt{background:transparent;border:1px solid #d9c59c}
+.section{max-width:1180px;margin:auto;padding:75px 24px}.section-head{text-align:center;margin-bottom:40px}.section-head .kicker{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;color:var(--gold)}h2{font-size:39px;font-weight:normal;margin:8px 0}.lead{color:var(--muted);max-width:720px;margin:auto}
+.cardgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--paper);border:1px solid var(--line);padding:30px}.num{font:12px Arial,sans-serif;color:var(--gold);letter-spacing:.15em}.card h3{font-size:23px;font-weight:normal}.card p{color:var(--muted);font-size:15px}
+.feature{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.featuregrid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature h2{font-size:42px}.quote{border-left:3px solid var(--gold);padding-left:24px;font-size:20px}
+.attorneys{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.attorney{background:var(--paper);border:1px solid var(--line);padding:24px;text-align:center}.seal{width:68px;height:68px;border:1px solid var(--gold);border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;color:var(--gold);font-size:22px}.attorney h3{font-size:18px;font-weight:normal;margin:8px 0}.attorney p{font:12px Arial,sans-serif;color:var(--muted)}
+.contact{background:var(--navy);color:#fff}.contact .section-head .lead{color:#cdd2d5}.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}.contactinfo{padding:20px 0}.contactinfo div{padding:17px 0;border-bottom:1px solid rgba(255,255,255,.16)}.contactinfo span{display:block;font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.17em;color:#d7bb83}
+form{background:var(--paper);padding:28px;color:var(--ink)}label{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}input,select,textarea{width:100%;padding:12px;margin:6px 0 16px;border:1px solid var(--line);font:15px Georgia,serif;background:#fff}textarea{min-height:120px}.notice{font:11px Arial,sans-serif;color:#7a8388;margin-top:12px}
+footer{background:#0a1015;color:#aeb6bb;padding:30px 6%;font:11px Arial,sans-serif;text-align:center}.demo{position:fixed;bottom:0;left:0;right:0;background:#8b1e1e;color:#fff;text-align:center;padding:8px;font:11px Arial,sans-serif;letter-spacing:.04em;z-index:99}
+@media(max-width:850px){nav{display:none}.cardgrid,.attorneys,.featuregrid,.contactgrid{grid-template-columns:1fr}.hero{padding:65px 20px}.section{padding:55px 20px}.brand strong{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="topbar">PROBATE • ESTATE ADMINISTRATION • LEGACY COUNSEL</div>
+<header><div class="nav">
+  <a class="brand" href="#home"><img src="logo.png" alt="Heritage Waylen Law Firm logo"><div><strong>HERITAGE WAYLEN</strong><small>LAW FIRM</small></div></a>
+  <nav><a href="#practice">Practice</a><a href="#attorneys">Attorneys</a><a href="#contact">Contact</a><a class="cta" href="#contact">Book Consultation</a></nav>
+</div></header>
+
+<main id="home">
+<section class="hero">
+  <div class="eyebrow">Counsel • Integrity • Legacy</div>
+  <h1>Guidance When Your Family Needs It Most.</h1>
+  <p>Authoritative probate and estate guidance delivered with clarity, discretion and professional care.</p>
+  <a class="btn" href="#contact">Request a Consultation</a>
+  <a class="btn alt" href="#attorneys">Meet Our Attorneys</a>
+</section>
+
+<section class="section" id="practice">
+  <div class="section-head"><div class="kicker">Our Practice</div><h2>Probate Expertise</h2><p class="lead">We provide authoritative guidance on probate and estate legal matters, helping clients navigate estate administration with precision and compassion while protecting the legacy of their families.</p></div>
+  <div class="cardgrid">
+    <article class="card"><div class="num">01 / PROBATE</div><h3>Estate Administration</h3><p>Guidance through the procedural and legal requirements involved in administering an estate, from initial filings through resolution.</p></article>
+    <article class="card"><div class="num">02 / COUNSEL</div><h3>Probate Disputes</h3><p>Strategic legal support for contested estate matters, beneficiary disputes and other complex probate challenges.</p></article>
+    <article class="card"><div class="num">03 / LEGACY</div><h3>Estate Planning</h3><p>Forward-looking counsel designed to help individuals organize their affairs and communicate their wishes clearly.</p></article>
+  </div>
+</section>
+
+<section class="feature"><div class="section featuregrid">
+  <div><div class="kicker" style="font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;color:#b08a45">Professional Integrity</div><h2>Clear counsel. Careful advocacy. Lasting perspective.</h2><p style="color:#66717a">Our specialized focus is built around careful legal analysis, transparent communication and respect for the families we serve.</p></div>
+  <div class="quote">“Every estate carries a history. Our role is to help clients navigate the law while preserving what matters most.”</div>
+</div></section>
+
+<section class="section" id="attorneys">
+  <div class="section-head"><div class="kicker">The Firm</div><h2>Our Attorneys</h2><p class="lead">Meet the legal professionals listed for this website concept.</p></div>
+  <div class="attorneys">
+    <article class="attorney"><div class="seal">§</div><h3>David Jamel Wilson</h3><p>ATTORNEY • PROBATE & ESTATE LAW</p></article>
+    <article class="attorney"><div class="seal">§</div><h3>Howard Steven Larry</h3><p>ATTORNEY • ESTATE ADMINISTRATION</p></article>
+    <article class="attorney"><div class="seal">§</div><h3>Santos Andreas</h3><p>ATTORNEY • PROBATE COUNSEL</p></article>
+    <article class="attorney"><div class="seal">§</div><h3>Selena Nichole Williams</h3><p>ATTORNEY • ESTATE & LEGACY COUNSEL</p></article>
+  </div>
+</section>
+
+<section class="contact" id="contact"><div class="section">
+  <div class="section-head"><div class="kicker">Contact Counsel</div><h2>Book a Consultation</h2><p class="lead">Send an inquiry and the firm can follow up regarding your matter.</p></div>
+  <div class="contactgrid">
+    <div class="contactinfo">
+      <div><span>Phone</span><a href="tel:+17602990209">+1 760 299 0209</a></div>
+      <div><span>Email</span><a href="mailto:Davidjamelwilson001@gmail.com">Davidjamelwilson001@gmail.com</a></div>
+      <div><span>Office</span>Houston, Texas, United States</div>
+      <div><span>Services</span>Probate • Estate Administration • Estate Planning</div>
+    </div>
+    <form onsubmit="event.preventDefault(); alert('Demo form only — connect this form to your secure intake/booking system before publishing.');">
+      <label>Full Name</label><input required>
+      <label>Email</label><input type="email" required>
+      <label>Service</label><select><option>Probate consultation</option><option>Estate administration</option><option>Estate planning</option><option>Other</option></select>
+      <label>Preferred consultation date</label><input type="date">
+      <label>Brief description</label><textarea placeholder="Please do not include confidential or privileged information in this demo form."></textarea>
+      <button class="btn" type="submit" style="border:0;cursor:pointer">Request Consultation</button>
+      <div class="notice">This demonstration form does not transmit or store submissions.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer>© 2026 Heritage Waylen Law Firm — Website concept. Legal services, attorney credentials, office details and licensing should be independently verified before publication.</footer>
+<div class="demo">DEMO / CONCEPT SITE — NOT AN OPERATING LAW FIRM OR LEGAL SERVICE</div>
+</body>
+</html>
